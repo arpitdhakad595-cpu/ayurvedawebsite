@@ -1,0 +1,337 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  cursor: default;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: whitesmoke;
+}
+
+.border {
+  border: 2px solid rgb(0, 0, 0) transparent;
+}
+
+.border:hover {
+  border: 2px solid black;
+  border-radius: 0.5rem;
+}
+
+.btn:hover {
+  background-color: rgb(241, 226, 11);
+  width: 210px;
+  height: 40px;
+}
+
+/* header styling */
+header {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: fixed;
+  z-index: 1000px;
+}
+
+.nav-bar {
+  width: 100%;
+  height: 60px;
+  background-image: url(/img/bg.jpg);
+  background-size: cover;
+  overflow: hidden;
+  /* background: linear-gradient(#96A78D, #B6CEB4); */
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border-bottom: 2px solid black;
+}
+
+.nav-barr {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-image: url(/img/images.png);
+  background-size: cover;
+  overflow: hidden;
+  align-content: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.search-bar .search-box {
+  width: 70%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 50%;
+  border: none;
+}
+
+#search-btn {
+  width: 25px;
+  height: 30px;
+  background-color: whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  border-top-right-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#search-btn:hover {
+  border: 2.5px solid #ffffff;
+  border-top-right-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  background-color: rgb(212, 212, 212);
+}
+
+.inpt {
+  width: 500px;
+  height: 30px;
+  border: none;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  border-left: 2px solid black;
+  border-bottom-left-radius: 0.5rem;
+  border-top-left-radius: 0.5rem;
+  background-color: whitesmoke;
+  padding: 10px;
+  cursor: text;
+}
+
+.inpt:hover {
+  border-top: 2.5px solid #ffffff;
+  border-bottom: 2.5px solid #ffffff;
+  border-left: 2.5px solid #ffffff;
+  border-bottom-left-radius: 0.5rem;
+  border-top-left-radius: 0.5rem;
+  background-color: rgb(212, 212, 212);
+  color: rgb(0, 0, 0);
+}
+
+.nav-box3 {
+  width: 50%;
+  height: 50px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  cursor: pointer;
+}
+
+.material-symbols-rounded {
+  cursor: pointer;
+}
+
+.home-bar {
+  width: 150px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.Products {
+  width: 150px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.About-bar {
+  width: 150px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.contact-bar {
+  width: 150px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+a {
+  font-size: 1.5rem;
+  color: black;
+  cursor: pointer;
+}
+
+/* main page styling */
+main {
+  width: 100%;
+  height: 200vh;
+  background: linear-gradient(#FFC29B, #FFECC0);
+}
+
+.page {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1.5px solid black;
+  background-image: url(/img/bg.jpg);
+  background-size: cover;
+}
+
+.headline {
+  width: 100%;
+  height: auto;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10rem;
+  background-size: cover;
+  text-align: center;
+  color: whitesmoke;
+  text-shadow: 5px 10px 10px black;
+  margin-top: 100px;
+  padding: 0;
+}
+
+.txt {
+  width: 100%;
+  height: auto;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 600;
+  font-size: 3rem;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  text-shadow: 5px 10px 10px black;
+  padding: 0;
+}
+
+.btn {
+  width: 200px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 1.5rem;
+  background-color: rgb(226, 141, 13);
+  border: none;
+  border: 1px solid rgba(77, 77, 77, 0.733);
+  border-radius: 0.5rem;
+  margin-top: 10px;
+  margin-bottom: 200px;
+}
+
+/* contact section */
+.contact-section {
+  width: 100%;
+  height: 110vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  background-image: url(/img/bg.jpg);
+  background-size: cover;
+}
+
+.section-title {
+  width: 100%;
+  height: auto;
+  font-size: 2rem;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 700;
+  text-align: center;
+    color: rgb(255, 255, 255);
+      text-shadow: 5px 10px 10px black;
+
+
+}
+
+#contactForm {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+  width: 90%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.cta-button {
+  width: 100px;
+  height: 30px;
+}
+
+/* footer */
+footer {
+  width: 100%;
+  height: 50vh;
+  background: linear-gradient(rgb(88, 87, 86));
+  display: flex;
+  justify-content: center;
+}
+
+.aboutbox {
+  width: 100%;
+  height: auto;
+}
+
+.aboutbox p {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.aboutus {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 1.5rem;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin-top: 50px;
+}
+
+
